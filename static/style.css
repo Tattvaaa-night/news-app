@@ -1,0 +1,145 @@
+/* ── RESET & BASE ── */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f0f4f8;
+    color: #1a1a2e;
+}
+
+/* ── NAVBAR ── */
+nav {
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    padding: 16px 32px;
+    display: flex;
+    gap: 24px;
+    align-items: center;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 600;
+    padding: 8px 20px;
+    border-radius: 25px;
+    transition: background 0.3s;
+}
+
+nav a:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+/* ── MAIN CONTENT ── */
+.content {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* ── SEARCH PAGE ── */
+h1 {
+    font-size: 36px;
+    margin-bottom: 24px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+form {
+    display: flex;
+    gap: 12px;
+    margin-top: 20px;
+}
+
+input[type="text"] {
+    flex: 1;
+    padding: 14px 20px;
+    border: 2px solid #667eea;
+    border-radius: 30px;
+    font-size: 16px;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input[type="text"]:focus {
+    border-color: #764ba2;
+}
+
+button {
+    padding: 14px 32px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity 0.3s;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+/* ── ARTICLE CARDS ── */
+.article {
+    background: white;
+    border-radius: 16px;
+    padding: 24px;
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(102, 126, 234, 0.1);
+    border-left: 5px solid #667eea;
+    transition: transform 0.2s;
+}
+
+.article:hover {
+    transform: translateY(-3px);
+}
+
+.article h3 {
+    font-size: 20px;
+    margin-bottom: 10px;
+    color: #1a1a2e;
+}
+
+.article p {
+    color: #555;
+    margin-bottom: 8px;
+    line-height: 1.6;
+}
+
+.article a {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 20px;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    border-radius: 20px;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.article a:hover {
+    opacity: 0.85;
+}
+
+.source {
+    font-size: 13px;
+    color: #667eea;
+    font-weight: 600;
+}
+
+/* ── FOOTER ── */
+footer {
+    text-align: center;
+    padding: 24px;
+    color: #888;
+    font-size: 14px;
+    margin-top: 40px;
+}
